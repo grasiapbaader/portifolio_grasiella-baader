@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grasiella Baader - Portfólio</title>
+
+    <link rel="icon" type="image/png" href="img/icon.png">
+    <!-- Font DM Serif Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FONT-AWESOME -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- navbar -->
+<nav id="navbar">
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Sobre</a></li>
+        <li><a href="#projects">Projetos</a></li>
+        <li><a href="#contact">Contato</a></li>
+    </ul>
+
+    <!-- resume button -->
+    <a href="./pdf/curriculo_Grasiella-Baader.pdf" download class="btn-resume">
+        <span>Currículo</span>
+        <i class="fa-solid fa-arrow-down"></i>
+    </a>
+</nav>
+
+<!-- home -->
+<section id="home">
+    <div class="home-background">
+        <div class="grid"></div>
+    </div>
+
+    <div id="home-content">
+        <div class="home-text">
+            <h1>Olá, me chamo<br>
+                <em>Grasiella!</em><br>
+            </h1>
+            <p class="home-description">Atuo como Analista de TI e sou estudante de Engenharia de Software! Estou em busca da minha primeira oportunidade como desenvolvedora.</p>
+            <div class="home-buttons">
+                <a href="https://www.linkedin.com/in/grasiella-baader-25a73b306/" target="_blank" class="btn-primary">
+                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="#projects" class="btn-project">Ver projetos →</a>
+            </div>
+        </div>
+
+        <!-- profile photo -->
+        <div class="home-image">
+            <div class="my-image">
+                <img src="img/perfil.jpg" alt="Imagem de perfil - Grasiella Baader">
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+<!-- about me -->
+<section id="about">
+    <div class="about-content">
+        <div class="about-text">
+            <h2><em>Sobre mim</em></h2>
+            <p>Gosto muito de desenvolvimento web e estou constantemente buscando evoluir minhas habilidades.</p>
+            <p>A nota do ENEM que conquistei com meses de estudo abriu uma porta enorme: uma <span>bolsa integral</span> pelo programa ProUni para o curso de Engenharia de Software na UNINTER.</p>
+            <p>Atualmente sou <span>Analista de TI</span> na empresa Dosetec, onde sigo desenvolvendo minhas competências e adquirindo experiência prática na área da tecnologia.</p>
+            <div class="about-info">
+                <div class="info">
+                    <div class="info-1">100%</div>
+                    <div class="info-2">bolsa Prouni</div>
+                </div>
+        
+            <a href="https://github.com/grasiapbaader" target="_blank" class="btn-primary github-about" style="width:fit-content">
+                <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            </div>
+        </div>
+
+        <div class="about-skills">
+            <div class="skills-grid">
+                <div class="skill">
+                    <i class="fa-brands fa-html5"></i>
+                    <span>HTML</span>
+                </div>
+                <div class="skill">
+                    <i class="fa-brands fa-css3-alt"></i>
+                    <span>CSS</span>
+                </div>
+                <div class="skill">
+                    <i class="fa-brands fa-square-js"></i>
+                    <span>JavaScript</span>
+                </div>
+                <div class="skill">
+                    <i class="fa-brands fa-react"></i>
+                    <span>React</span>
+                </div>
+                <div class="skill">
+                    <i class="fa-brands fa-python"></i>
+                    <span>Python</span>
+                </div>
+                <div class="skill">
+                    <i class="fa-brands fa-github"></i>
+                    <span>GitHub</span>
+                </div>
+                <div class="skill">
+                    <i class="fa-brands fa-git-alt"></i>
+                    <span>Git</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- projects -->
+<section id="projects">
+    <div class="projects-content">
+        <h2><em>Meus Projetos</em></h2>
+        <p>Alguns projetos simples que construí ao longo da minha aprendizagem.</p>
+    </div>
+
+    <div class="projects-grid">
+
+        <div class="project">
+            <div class="project-img" onclick="openImage('./img/controle-financas.png', 'Controle de Finanças')">
+                <img src="/img/controle-financas.png" alt="Controle de Finanças">
+                <div class="project-expand">
+                    <i class="fa-solid fa-expand"></i>
+                </div>
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+                <h3>Controle de Finanças</h3>
+                <p>Controle financeiro pessoal com registro de entradas e gastos, cálculo automático de saldo e armazenamento com LocalStorage.</p>
+                <a href="https://grasiapbaader.github.io/controle-financas/" target="_blank" class="project-link">
+                    Ver projeto <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-img" onclick="openImage('./img/gerador-QRcode.png', 'Gerador de QR-Code')">
+                <img src="/img/gerador-QRcode.png" alt="Gerador de QR-Code">
+                <div class="project-expand">
+                    <i class="fa-solid fa-expand"></i>
+                </div>
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+                <h3>Gerador de QR-Code</h3>
+                <p>Ferramenta para gerar QR Codes dinamicamente a partir de texto ou URL.</p>
+                <a href="https://grasiapbaader.github.io/gerador-qrcode/" target="_blank" class="project-link">
+                    Ver projeto <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-img" onclick="openImage('/img/box-shadow.png', 'Box-shadow CSS')">
+                <img src="/img/box-shadow2.png" alt="Box-shadow CSS">
+                <div class="project-expand">
+                    <i class="fa-solid fa-expand"></i>
+                </div>
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+                <h3>Box-shadow Generator</h3>
+                <p>Gerador de box-shadow em CSS com visualização e cópia do código pronto para uso em projetos web.</p>
+                <a href="https://grasiapbaader.github.io/box-shadow-generator/" target="_blank" class="project-link">
+                    Ver projeto <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-img" onclick="openImage('/img/calculadora-imc.png', 'Calculadora IMC')">
+                <img src="/img/calculadora-imc.png" alt="Calculadora IMC">
+                <div class="project-expand">
+                    <i class="fa-solid fa-expand"></i>
+                </div>
+            </div>
+            <div class="project-info">
+                <div class="project-tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+                <h3>Calculadora de IMC</h3>
+                <p>Calculadora de Índice de Massa Corporal com feedback por categoria e resultado instantâneo ao usuário.</p>
+                <a href="https://grasiapbaader.github.io/calcularIMC/" target="_blank" class="project-link">
+                    Ver projeto <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="home-background">
+        <div class="grid"></div>
+    </div>
+    <div class="contact-content">
+        <h2><em>Meu Contato</em></h2>
+        <p>Estou em busca da minha primeira oportunidade como desenvolvedora. Se você tem um projeto interessante ou uma vaga em aberto, adoraria trocar uma ideia.</p>
+        <div class="contact-links">
+            <a href="https://www.linkedin.com/in/grasiella-baader-25a73b306/" target="_blank" class="btn-primary">
+                    <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+        </div>
+    </div>
+</section>
+             
+<!-- footer -->
+<footer>
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <p>Desenvolvido por Grasiella Baader</p>
+            <p>© All rights reserved</p>
+        </div>
+        <div class="footer-social">
+            <a href="https://github.com/grasiapbaader" target="_blank" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/grasiella-baader-25a73b306/" target="_blank" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+
+<!-- modal -->
+<div id="modal-image" onclick="closeImage()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+        <button class="modal-close" onclick="closeImage()">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <p class="modal-title" id="modal-title"></p>
+        <img id="expanded-image" alt="">
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
